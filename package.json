@@ -1,0 +1,17 @@
+{
+	"name": "docker-image",
+	"version": "1.0.0",
+	"description": "express server hosting static files from public directory",
+	"type": "module",
+	"scripts": {
+		"start": "node src/index.js",
+		"docker:build": "docker build -t pujankhunt/static-files-server ."
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"packageManager": "pnpm@10.17.0",
+	"dependencies": {
+		"express": "^5.1.0"
+	}
+}
